@@ -53,7 +53,7 @@
         time: "20:00",
         userId: 7,
         kudosId: [3, 5]
-      }
+      },
       3: {
         id: 3,
         title: "marathon",
@@ -67,7 +67,7 @@
     Comments: {
       1: {
         id: 1,
-        comment: "Great bike ride!"
+        comment: "Great bike ride!",
         userId: 6,
         activitiesId: 2,
       },
