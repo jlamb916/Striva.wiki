@@ -73,7 +73,7 @@
       },
       2: {
         id: 2,
-        comment: "Woah great finish at the marathon"
+        comment: "Woah great finish at the marathon",
         userId: 7,
         activitiesId: 3,
       }
