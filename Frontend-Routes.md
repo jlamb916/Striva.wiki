@@ -40,7 +40,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `FollowerCount`
     * `FollowingCount`
   * `Stats`
-    * `RecentActivites`
+    * `RecentActivities`
     * `AllTimePRs`
 * `/Activities/new`
   * `ActivityForm`
