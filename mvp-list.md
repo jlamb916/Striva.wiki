@@ -1,5 +1,5 @@
 # MVP List
-Striva, a Strava clone, is a fitness tracker that allows you to upload workouts, track your stats, with added social media features. Users can publicly share their workouts and routes as well as keep up with their friends. Users can view other users routes, as well as give kudos, "likes", and add comments.
+Striva, a Strava clone, is a fitness tracker that allows you to upload workouts, track your stats, with added social media features. Users can publicly share their workouts and routes as well as keep up to date with their friends. Users can view other users routes, as well as give kudos, "likes", and add comments onto workouts.
 
 ## 1.Hosting on Heroku (06/22/2020, 1 day)
 
