@@ -11,21 +11,11 @@
         id: 7,
         username: speedster421,
         email: speedster421@gmail.com,
-        followingsIds: [6, 8],
-        followersIds: [6, 8],
-        activitiesIds: [2],
-        commentsIds: [2],
-        kudosIds: [1, 6],
       },
       8: {
         id: 8,
         username: ligtningjuice0,
         email: lightningjuice@gmail.com,
-        followingsIds: [6, 7],
-        followersIds: [6, 7],
-        activitiesIds: [3],
-        commentsIds: [],
-        kudosIds: [2, 5],
       }
     },
     routes: {
@@ -78,7 +68,7 @@
         time: "05:43:00",
         userId: 8,
     },
-    Followers: {
+    Followings: {
       1: {
          id: 1,
          userId: 6,
@@ -99,7 +89,7 @@
       2: {
          id: 2
          userId: 7,
-         activities: 2,
+         activitiesId: 2,
       },
     },
     Comments: {
