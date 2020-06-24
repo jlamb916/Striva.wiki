@@ -29,7 +29,7 @@ Striva, a Strava clone, is a fitness tracker that allows you to upload workouts,
 * logged in User can view recent activities of users they 
   follow
 
-## 8.Production README (07/03/2020, 0.5 days)
+## 8.Production README (07/02/2020, 0.5 days)
 
-## 7. Comments (07/02/2020, 1 day)
+## 7. Comments (07/03/2020, 1 day)
 * User can comment on other users workouts
