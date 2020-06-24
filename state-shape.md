@@ -6,11 +6,6 @@
         id: 6,
         username: flash123,
         email: flash123@gmail.com,
-        followingsIds: [7, 8],
-        followersIds: [7, 8],
-        activitiesIds: [1],
-        commentsIds: [1],
-        kudosIds: [3, 4],
       },
       7: {
         id: 7,
@@ -33,6 +28,27 @@
         kudosIds: [2, 5],
       }
     },
+    routes: {
+      1: {
+        id: 1,
+        name: "loops around park",
+        transportation: "running",
+        distance: "0.5",
+        time: "10:05",
+        elevation: 50,
+        image_url: "www.google.api.com",
+        userId: 6,
+      },
+      2: {
+        id: 2,
+        name: "bayside route",
+        transportation: "biking",
+        distance: "7.2",
+        time: "2:00:12",
+        elevation: 140,
+        image_url: "www.google.api.com",
+        userId: 7,
+      },
     activities: {
       1: {
         id: 1,
@@ -42,7 +58,6 @@
         distance: "0.5",
         time: "10:05",
         userId: 6,
-        kudosId: [1, 2]
       },
       2: {
         id: 2,
@@ -52,7 +67,6 @@
         distance: "3.0",
         time: "20:00",
         userId: 7,
-        kudosId: [3, 5]
       },
       3: {
         id: 3,
@@ -62,7 +76,30 @@
         distance: "20.0",
         time: "05:43:00",
         userId: 8,
-        kudosId: [4, 6]
+    },
+    Followers: {
+      1: {
+         id: 1,
+         userId: 6,
+         followingId: 7,
+      },
+      2: {
+         id: 2
+         userId: 7,
+         followingId: 6,
+      },
+    },
+    Kudos: {
+      1: {
+         id: 1,
+         userId: 6,
+         activitiesId: 1,
+      },
+      2: {
+         id: 2
+         userId: 7,
+         activities: 2,
+      },
     },
     Comments: {
       1: {
@@ -73,7 +110,7 @@
       },
       2: {
         id: 2,
-        comment: "Woah great finish at the marathon",
+        comment: "Woah, great finish at the marathon",
         userId: 7,
         activitiesId: 3,
       }
