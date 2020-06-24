@@ -48,7 +48,7 @@
         elevation: 140,
         image_url: "www.google.api.com",
         userId: 7,
-      },
+    },
     activities: {
       1: {
         id: 1,
