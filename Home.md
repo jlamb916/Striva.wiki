@@ -2,7 +2,7 @@ Welcome to the Striva wiki!
 
 # Striva Proposal
 
-[Striva Heroku]()
+[Striva Heroku](https://striva2.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
